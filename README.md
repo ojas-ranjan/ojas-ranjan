@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://ojasranjan.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=24&duration=3200&pause=1000&color=4F46E5&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Ojas+Ranjan;Vibe+Coder+%26+AI-Assisted+Full-Stack+Dev;Turning+Ideas+into+Shipped+Products+with+AI;Web+%E2%80%A2+Mobile+%E2%80%A2+Voice+AI+%E2%80%A2+MCP+Tools" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=24&duration=3200&pause=1000&color=4F46E5&center=true&vCenter=true&width=660&lines=Hi%2C+I%27m+Ojas+Ranjan;Vibe+Coder+%26+AI-Assisted+Full-Stack+Dev;AI+Automation+%E2%80%A2+Web+%E2%80%A2+Mobile+%E2%80%A2+Voice+AI;3D+Modeling+%E2%80%A2+PCB+Design+%E2%80%A2+Video+Editing" alt="Typing SVG" />
 </a>
 
 <p>
-  Vibe coder &amp; AI-assisted full-stack developer from India — combining modern AI coding workflows with product thinking, clean UI, and cloud deployment to ship real web, mobile, and voice AI products fast.
+  Vibe coder, AI automation builder, and multi-disciplinary creator from India — shipping web, mobile, and voice AI products alongside 3D modeling, PCB prototyping, and video editing.
 </p>
 
 <p>
@@ -24,24 +24,25 @@
 
 ---
 
-### What I Focus On
+### What I Build & Do
 
-- **AI-Assisted Full-Stack Shipping:** Going from idea to deployed product rapidly using AI coding agents, structured architecture, and automated verification.
-- **Voice AI & MCP Systems:** Building AI calling assistants, deterministic conversation safety engines, zero-cost simulators, and OAuth 2.1 MCP servers.
-- **Web & Mobile Apps:** Shipping responsive Next.js web apps and Expo / React Native Android apps with native Kotlin integrations.
-- **Minimal UI & Graphics:** Crafting clean, uncluttered interfaces and visual assets.
+- **AI Automation & Agent Systems:** End-to-end automated workflows, AI voice calling assistants, deterministic safety engines, scheduled jobs, and OAuth 2.1 MCP servers.
+- **AI-Assisted Full-Stack Apps:** Rapidly shipping Next.js web products, FastAPI/Node.js backends, and Expo / React Native Android apps with native Kotlin integrations.
+- **3D Modeling & PCB Design:** Designing functional 3D CAD models/enclosures and custom PCB layouts for hardware & electronics projects.
+- **Video Editing & Visual Design:** Editing engaging creator videos ([@OjasUncovers](https://www.youtube.com/@OjasUncovers)), minimal product UIs, and brand graphics.
 
 ---
 
 ### Explore My Profile (Click to Expand)
 
 <details open>
-<summary><b>Tech Stack &amp; AI Workflow</b></summary>
+<summary><b>Skills, Stack &amp; Tools</b></summary>
 <br />
 
-**AI & Agentic Workflow**
+**AI & Automation**
 
 ![AI-Assisted Dev](https://img.shields.io/badge/AI--Assisted_Dev-4F46E5?style=flat-square&logo=openai&logoColor=white)
+![AI Automation](https://img.shields.io/badge/AI_Automation-0EA5E9?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6366F1?style=flat-square)
 ![MCP Servers](https://img.shields.io/badge/MCP_Servers-0F172A?style=flat-square)
 ![Voice AI](https://img.shields.io/badge/Voice_AI_Agents-7C3AED?style=flat-square)
@@ -66,8 +67,11 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-**Design & Tooling**
+**3D, Hardware & Creative Media**
 
+![3D Modeling](https://img.shields.io/badge/3D_Modeling_%26_CAD-EA580C?style=flat-square)
+![PCB Design](https://img.shields.io/badge/PCB_Design-15803D?style=flat-square)
+![Video Editing](https://img.shields.io/badge/Video_Editing-DB2777?style=flat-square)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -82,6 +86,7 @@
 | :--- | :--- | :--- |
 | **Ojas AI** *(Coming to GitHub)* | Open-source AI calling assistant, Business Outreach CRM, 13-scenario deterministic safety simulator, native Android call screening &amp; 32-tool OAuth 2.1 MCP server | FastAPI, Expo, Kotlin, Turso, Sarvam AI |
 | **[Personal Portfolio](https://ojasranjan.vercel.app/)** | Interactive developer &amp; designer portfolio live on Vercel | Next.js, TypeScript, CSS |
+| **[@OjasUncovers](https://www.youtube.com/@OjasUncovers)** | Video content creation &amp; editing | Video Editing, Visual Design |
 
 </details>
 
@@ -90,7 +95,7 @@
 <br />
 
 1. **Define the Problem:** Focus on real workflows, user friction, and clear outcomes.
-2. **AI-Assisted Prototyping:** Iterate rapidly on architecture, backend APIs, and mobile/web UI using modern AI coding workflows.
+2. **AI-Assisted Prototyping:** Iterate rapidly across software, automation, and hardware/3D concepts.
 3. **Guardrails &amp; Verification:** Add deterministic safety checks, automated tests, and security hardening before release.
 4. **Ship &amp; Iterate:** Deploy live on cloud infrastructure and refine based on real usage.
 
