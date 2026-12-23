@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://ojasranjan.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=24&duration=3200&pause=1000&color=4F46E5&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Ojas+Ranjan;Full-Stack+Web+%26+Mobile+Developer;Building+AI+Voice+Agents+%26+MCP+Tools;Next.js+%E2%80%A2+React+Native+%E2%80%A2+FastAPI+%E2%80%A2+Python" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=24&duration=3200&pause=1000&color=4F46E5&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Ojas+Ranjan;Vibe+Coder+%26+AI-Assisted+Full-Stack+Dev;Turning+Ideas+into+Shipped+Products+with+AI;Web+%E2%80%A2+Mobile+%E2%80%A2+Voice+AI+%E2%80%A2+MCP+Tools" alt="Typing SVG" />
 </a>
 
 <p>
-  Full-stack web, mobile, and AI developer from India building fast digital products from database to pixel-perfect UI.
+  Vibe coder &amp; AI-assisted full-stack developer from India — combining modern AI coding workflows with product thinking, clean UI, and cloud deployment to ship real web, mobile, and voice AI products fast.
 </p>
 
 <p>
@@ -24,20 +24,27 @@
 
 ---
 
-### What I Build
+### What I Focus On
 
-- **AI Voice & Automation Systems:** End-to-end calling assistants, deterministic conversation guardrails, and OAuth 2.1 MCP servers.
-- **Cross-Platform Mobile Apps:** React Native & Expo apps with custom native Android Kotlin integrations.
-- **Full-Stack Web Products:** Fast, responsive web applications with Next.js, TypeScript, FastAPI, Node.js, and cloud databases.
-- **UI & Brand Graphics:** Clean minimal interfaces, design systems, and social media visuals.
+- **AI-Assisted Full-Stack Shipping:** Going from idea to deployed product rapidly using AI coding agents, structured architecture, and automated verification.
+- **Voice AI & MCP Systems:** Building AI calling assistants, deterministic conversation safety engines, zero-cost simulators, and OAuth 2.1 MCP servers.
+- **Web & Mobile Apps:** Shipping responsive Next.js web apps and Expo / React Native Android apps with native Kotlin integrations.
+- **Minimal UI & Graphics:** Crafting clean, uncluttered interfaces and visual assets.
 
 ---
 
 ### Explore My Profile (Click to Expand)
 
 <details open>
-<summary><b>Tech Stack & Tools</b></summary>
+<summary><b>Tech Stack &amp; AI Workflow</b></summary>
 <br />
+
+**AI & Agentic Workflow**
+
+![AI-Assisted Dev](https://img.shields.io/badge/AI--Assisted_Dev-4F46E5?style=flat-square&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6366F1?style=flat-square)
+![MCP Servers](https://img.shields.io/badge/MCP_Servers-0F172A?style=flat-square)
+![Voice AI](https://img.shields.io/badge/Voice_AI_Agents-7C3AED?style=flat-square)
 
 **Frontend & Mobile**
 
@@ -50,18 +57,16 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
-**Backend, AI & Cloud**
+**Backend, Databases & Cloud**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite_&_Turso-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![SQLite & Turso](https://img.shields.io/badge/SQLite_%26_Turso-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-**Design & Workflow**
+**Design & Tooling**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -70,24 +75,24 @@
 </details>
 
 <details>
-<summary><b>Featured Projects</b></summary>
+<summary><b>Currently Building &amp; Shipping</b></summary>
 <br />
 
-| Project | Description | Stack |
+| Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| **[ojas-ranjan-portfolio](https://github.com/ojas-ranjan/ojas-ranjan-portfolio)** | Personal developer & designer portfolio deployed live at [ojasranjan.vercel.app](https://ojasranjan.vercel.app/) | Next.js, TypeScript, CSS |
-| **[video-downloader](https://github.com/ojas-ranjan/video-downloader)** | Lightweight Python utility for fast media downloads | Python |
-| **Ojas AI** *(Open-Source Release)* | AI calling assistant, Business CRM, deterministic safety simulator, native Android screening & OAuth 2.1 MCP server | FastAPI, Expo, Kotlin, Turso |
+| **Ojas AI** *(Coming to GitHub)* | Open-source AI calling assistant, Business Outreach CRM, 13-scenario deterministic safety simulator, native Android call screening &amp; 32-tool OAuth 2.1 MCP server | FastAPI, Expo, Kotlin, Turso, Sarvam AI |
+| **[Personal Portfolio](https://ojasranjan.vercel.app/)** | Interactive developer &amp; designer portfolio live on Vercel | Next.js, TypeScript, CSS |
 
 </details>
 
 <details>
-<summary><b>Developer Journey & Process</b></summary>
+<summary><b>How I Build (Vibe Coding to Production)</b></summary>
 <br />
 
-- **2024:** Started shipping web interfaces with React, Next.js, and brand graphics.
-- **2025:** Expanded into backend APIs (Node.js, Python, FastAPI), cloud databases, and React Native / Expo mobile apps.
-- **2026:** Building full-stack products and AI voice/agent systems end to end — *Discover -> Ideate -> Design -> Develop -> Deliver*.
+1. **Define the Problem:** Focus on real workflows, user friction, and clear outcomes.
+2. **AI-Assisted Prototyping:** Iterate rapidly on architecture, backend APIs, and mobile/web UI using modern AI coding workflows.
+3. **Guardrails &amp; Verification:** Add deterministic safety checks, automated tests, and security hardening before release.
+4. **Ship &amp; Iterate:** Deploy live on cloud infrastructure and refine based on real usage.
 
 </details>
 
