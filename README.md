@@ -99,8 +99,4 @@
 
 <img src="https://streak-stats.demolab.com?user=ojas-ranjan&theme=transparent&hide_border=true&ring=4F46E5&fire=4F46E5&currStreakLabel=4F46E5" alt="GitHub Streak" />
 
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ojas-ranjan&bg_color=0d1117&color=c9d1d9&line=6366f1&point=818cf8&area=true&hide_border=true" alt="GitHub Activity Graph" />
-
 </div>
