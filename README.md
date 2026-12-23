@@ -6,7 +6,7 @@ Outside of software, I also do 3D modeling, PCB design, and video editing.
 
 ### Currently building
 
-- **Ojas AI:** an AI calling assistant, business outreach CRM, and MCP server (FastAPI, Expo, Kotlin). Open-source release coming here soon.
+- **[Ojas AI](https://github.com/ojas-ranjan/ojas-ai):** self-hosted AI calling assistant, business outreach CRM, safety simulator, and 32-tool MCP server (FastAPI, Expo, Kotlin).
 
 <p>
   <samp>
